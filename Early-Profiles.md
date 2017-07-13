@@ -4,3 +4,4 @@ For now scaling results are being tested on Cheyenne using gfortran and opencoar
 Initial scaling results on a small domain yielded little above ~72 cores (2 nodes)
 
 After increasing the domain size substantially, scaling continued up to 180 cores pretty easily. 
+![large domain scaling figure](images/scaling_1.png)
